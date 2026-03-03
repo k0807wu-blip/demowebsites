@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="zh-TW">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>莫小奇 | AWAKEN YOUR COSMIC POWER</title>
+    <title>Mo Xiaoqi | AWAKEN YOUR COSMIC POWER</title>
     <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
     <script src="https://unpkg.com/lucide@latest"></script>
     <script src="https://cdn.tailwindcss.com"></script>
@@ -25,7 +25,7 @@
 
         .font-cinzel { font-family: 'Cinzel', serif; }
 
-        /* 全域動態星空 */
+        /* Global Dynamic Starfield */
         #star-canvas {
             position: fixed;
             top: 0;
@@ -36,12 +36,12 @@
             pointer-events: none;
         }
 
-        /* 背景漸層：模擬照片中的深邃宇宙 */
+        /* Background Gradient */
         .cosmic-gradient {
             background: radial-gradient(circle at 50% 50%, #2a1b4e 0%, #0d0d2b 40%, #000000 100%);
         }
 
-        /* 核心星盤背景：模擬照片中巨大的發光圓盤 */
+        /* Core Zodiac Wheel Background */
         .zodiac-bg-wheel {
             position: absolute;
             top: 50%;
@@ -57,7 +57,6 @@
             animation: rotate-slow 120s linear infinite;
         }
 
-        /* 星盤內部的線條與符號裝飾 */
         .zodiac-bg-wheel::after {
             content: "";
             position: absolute;
@@ -71,25 +70,23 @@
             to { transform: translate(-50%, -50%) rotate(360deg); }
         }
 
-        /* 人物肖像：模擬照片中的佈局 */
+        /* Hero Portrait */
         .hero-portrait {
             position: relative;
             z-index: 10;
             max-width: 550px;
             width: 100%;
-            /* 柔和邊緣，讓底部與背景融合 */
             -webkit-mask-image: linear-gradient(to bottom, black 85%, transparent 100%);
             mask-image: linear-gradient(to bottom, black 85%, transparent 100%);
         }
 
-        /* 照片中的文字裝飾風格 */
         .text-glow-gold {
             color: var(--gold-light);
             text-shadow: 0 0 15px rgba(212, 175, 55, 0.5);
             letter-spacing: 0.3em;
         }
 
-        /* 導覽列 */
+        /* Navigation */
         nav {
             background: rgba(0, 0, 0, 0.6);
             backdrop-filter: blur(20px);
@@ -97,7 +94,7 @@
             border-bottom: 1px solid rgba(255, 255, 255, 0.05);
         }
 
-        /* 能量卡片 */
+        /* Collection Card */
         .collection-card {
             background: rgba(255, 255, 255, 0.02);
             border: 1px solid rgba(212, 175, 55, 0.15);
@@ -111,7 +108,6 @@
             box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4), 0 0 20px rgba(212, 175, 55, 0.2);
         }
 
-        /* 珠寶掛件效果 */
         .jewelry-float {
             animation: float 4s ease-in-out infinite;
         }
@@ -140,56 +136,51 @@
         </div>
     </nav>
 
-    <!-- Section 1: Hero (直接引用照片視覺) -->
+    <!-- Section 1: Hero -->
     <section class="relative min-h-screen cosmic-gradient flex items-center overflow-hidden pt-20">
-        <!-- 背景星盤 -->
         <div class="zodiac-bg-wheel"></div>
         
         <div class="container mx-auto px-6 md:px-12 grid md:grid-cols-2 gap-12 items-center relative z-20">
             
-            <div class="space-y-8 order-2 md:order-1">
+            <div class="space-y-8 order-2 md:order-1 text-center md:text-left">
                 <div class="space-y-2">
                     <p class="text-gold text-xs tracking-[0.4em] uppercase font-light">Le Voyant Collection</p>
                     <h1 class="text-5xl md:text-7xl font-cinzel leading-tight text-white">
-                        星鑽指引 <br>
-                        <span class="text-glow-gold">符獲幸運</span>
+                        CELESTIAL <br>
+                        <span class="text-glow-gold">FORTUNE</span>
                     </h1>
-                    <div class="h-[1px] w-20 bg-gold/50 my-6"></div>
+                    <div class="h-[1px] w-20 bg-gold/50 my-6 mx-auto md:mx-0"></div>
                     <p class="text-xl md:text-2xl font-light text-white/80 tracking-[0.2em]">
                         AWAKEN YOUR COSMIC POWER
                     </p>
                 </div>
                 
-                <div class="space-y-4 max-w-md">
+                <div class="space-y-4 max-w-md mx-auto md:mx-0">
                     <p class="text-white/60 leading-relaxed font-light text-sm md:text-base">
-                        <span class="text-white font-semibold">莫小奇老師</span> · 品牌星座大使<br>
-                        引領數十萬人找尋專屬星鑽能量，掌握命運節奏。
+                        <span class="text-white font-semibold">Master Mo Xiaoqi</span> · Brand Ambassador<br>
+                        Guiding thousands to unlock stellar energy and master the rhythm of destiny.
                     </p>
                 </div>
 
-                <div class="flex flex-wrap gap-4 pt-4">
+                <div class="flex flex-wrap justify-center md:justify-start gap-4 pt-4">
                     <button class="bg-white text-black px-10 py-4 rounded-full font-bold tracking-widest text-xs uppercase hover:bg-gold hover:text-white transition-all">
-                        查看本月運勢
+                        Monthly Forecast
                     </button>
                     <button class="border border-white/20 px-10 py-4 rounded-full font-light tracking-widest text-xs uppercase hover:border-gold transition-all">
-                        能量商品系列
+                        Explore Collection
                     </button>
                 </div>
             </div>
 
             <div class="flex justify-center md:justify-end order-1 md:order-2">
-                <!-- 人物肖像容器 -->
                 <div class="relative">
-                    <!-- 此處 src 請替換為您上傳的照片路徑 -->
-                    <!-- 我已預設使用模擬照片風格 -->
                     <img src="https://k0807wu.zeabur.app/i/46438f59-8bf5-40d3-bdb6-b4730d8529f6.png" 
-                         alt="莫小奇老師" 
+                         alt="Master Mo Xiaoqi" 
                          class="hero-portrait"
                          style="filter: contrast(1.05) brightness(1.1);">
                     
-                    <!-- 模擬照片中的珠寶飾品漂浮感 -->
                     <div class="absolute -bottom-10 -left-10 hidden lg:block jewelry-float">
-                        <div class="glass-card p-4 rounded-full border border-gold/30 bg-black/40 backdrop-blur-md">
+                        <div class="p-4 rounded-full border border-gold/30 bg-black/40 backdrop-blur-md">
                             <i data-lucide="gem" class="w-8 h-8 text-gold"></i>
                         </div>
                     </div>
@@ -197,7 +188,6 @@
             </div>
         </div>
 
-        <!-- 底部滾動提示 -->
         <div class="absolute bottom-10 left-1/2 -translate-x-1/2 text-[10px] tracking-[0.5em] text-white/20 uppercase">
             Scroll to Explore
         </div>
@@ -209,9 +199,9 @@
             <div class="flex flex-col md:flex-row justify-between items-end mb-20 gap-6">
                 <div class="space-y-4">
                     <h2 class="text-3xl font-cinzel text-white tracking-[0.2em]">COSMIC COLLECTION</h2>
-                    <p class="text-gold/60 text-xs tracking-widest uppercase">LE VOYANT 星運符系列</p>
+                    <p class="text-gold/60 text-xs tracking-widest uppercase">LE VOYANT ASTROLOGY SERIES</p>
                 </div>
-                <div class="text-white/40 text-xs tracking-widest uppercase pb-1 border-b border-white/10">
+                <div class="text-white/40 text-xs tracking-widest uppercase pb-1 border-b border-white/10 cursor-pointer">
                     View All Products
                 </div>
             </div>
@@ -223,8 +213,8 @@
                         <div class="absolute inset-0 bg-gradient-to-tr from-gold/10 to-transparent"></div>
                         <i data-lucide="sun" class="w-16 h-16 text-gold/30 group-hover:scale-110 transition-transform duration-700"></i>
                     </div>
-                    <h3 class="text-lg font-cinzel mb-3">本命星座能量手環</h3>
-                    <p class="text-white/40 text-xs mb-8 font-light leading-relaxed">強化個人磁場，提升運勢流動</p>
+                    <h3 class="text-lg font-cinzel mb-3">Natal Zodiac Bracelet</h3>
+                    <p class="text-white/40 text-xs mb-8 font-light leading-relaxed">Strengthen your aura and enhance the flow of positive energy.</p>
                     <div class="mt-auto">
                         <span class="text-gold font-cinzel text-xl">¥129 <span class="text-[10px] opacity-50 uppercase tracking-tighter">from</span></span>
                     </div>
@@ -236,8 +226,8 @@
                         <div class="absolute inset-0 bg-gradient-to-tr from-gold/30 to-transparent"></div>
                         <i data-lucide="sparkles" class="w-16 h-16 text-gold group-hover:scale-110 transition-transform duration-700"></i>
                     </div>
-                    <h3 class="text-lg font-cinzel mb-3">年度流年專屬解析</h3>
-                    <p class="text-white/40 text-xs mb-8 font-light leading-relaxed">專屬星盤報告，年度關鍵提醒</p>
+                    <h3 class="text-lg font-cinzel mb-3">Annual Transit Reading</h3>
+                    <p class="text-white/40 text-xs mb-8 font-light leading-relaxed">Personalized birth chart report with key annual milestones.</p>
                     <div class="mt-auto">
                         <span class="text-gold font-cinzel text-xl">¥299</span>
                     </div>
@@ -249,8 +239,8 @@
                         <div class="absolute inset-0 bg-gradient-to-tr from-gold/10 to-transparent"></div>
                         <i data-lucide="moon" class="w-16 h-16 text-gold/30 group-hover:scale-110 transition-transform duration-700"></i>
                     </div>
-                    <h3 class="text-lg font-cinzel mb-3">高階能量套組</h3>
-                    <p class="text-white/40 text-xs mb-8 font-light leading-relaxed">星盤解析 + 能量飾品 + 專屬建議</p>
+                    <h3 class="text-lg font-cinzel mb-3">Elite Energy Bundle</h3>
+                    <p class="text-white/40 text-xs mb-8 font-light leading-relaxed">Chart analysis + energy accessories + exclusive consultation.</p>
                     <div class="mt-auto">
                         <span class="text-gold font-cinzel text-xl">¥699</span>
                     </div>
@@ -267,49 +257,70 @@
                 <div class="h-[1px] w-12 bg-gold mx-auto mt-6"></div>
             </div>
 
-            <div class="grid grid-cols-3 md:grid-cols-6 gap-8">
-                <!-- 星座 Icons -->
+            <div class="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 gap-8">
                 <div class="flex flex-col items-center gap-3 cursor-pointer group">
-                    <div class="w-14 h-14 rounded-full border border-white/10 flex items-center justify-center group-hover:border-gold group-hover:bg-gold/10 transition-all">
-                        <span class="text-xl">♈</span>
-                    </div>
+                    <div class="w-14 h-14 rounded-full border border-white/10 flex items-center justify-center group-hover:border-gold group-hover:bg-gold/10 transition-all text-xl">♈</div>
                     <span class="text-[10px] tracking-widest text-white/50 group-hover:text-white uppercase">Aries</span>
                 </div>
-                <!-- ... 重複其他星座 ... -->
                 <div class="flex flex-col items-center gap-3 cursor-pointer group">
-                    <div class="w-14 h-14 rounded-full border border-white/10 flex items-center justify-center group-hover:border-gold group-hover:bg-gold/10 transition-all">
-                        <span class="text-xl">♉</span>
-                    </div>
+                    <div class="w-14 h-14 rounded-full border border-white/10 flex items-center justify-center group-hover:border-gold group-hover:bg-gold/10 transition-all text-xl">♉</div>
                     <span class="text-[10px] tracking-widest text-white/50 group-hover:text-white uppercase">Taurus</span>
                 </div>
                 <div class="flex flex-col items-center gap-3 cursor-pointer group">
-                    <div class="w-14 h-14 rounded-full border border-white/10 flex items-center justify-center group-hover:border-gold group-hover:bg-gold/10 transition-all">
-                        <span class="text-xl">♊</span>
-                    </div>
+                    <div class="w-14 h-14 rounded-full border border-white/10 flex items-center justify-center group-hover:border-gold group-hover:bg-gold/10 transition-all text-xl">♊</div>
                     <span class="text-[10px] tracking-widest text-white/50 group-hover:text-white uppercase">Gemini</span>
                 </div>
                 <div class="flex flex-col items-center gap-3 cursor-pointer group">
-                    <div class="w-14 h-14 rounded-full border border-white/10 flex items-center justify-center group-hover:border-gold group-hover:bg-gold/10 transition-all">
-                        <span class="text-xl">♋</span>
-                    </div>
+                    <div class="w-14 h-14 rounded-full border border-white/10 flex items-center justify-center group-hover:border-gold group-hover:bg-gold/10 transition-all text-xl">♋</div>
                     <span class="text-[10px] tracking-widest text-white/50 group-hover:text-white uppercase">Cancer</span>
                 </div>
                 <div class="flex flex-col items-center gap-3 cursor-pointer group">
-                    <div class="w-14 h-14 rounded-full border border-white/10 flex items-center justify-center group-hover:border-gold group-hover:bg-gold/10 transition-all">
-                        <span class="text-xl">♌</span>
-                    </div>
+                    <div class="w-14 h-14 rounded-full border border-white/10 flex items-center justify-center group-hover:border-gold group-hover:bg-gold/10 transition-all text-xl">♌</div>
                     <span class="text-[10px] tracking-widest text-white/50 group-hover:text-white uppercase">Leo</span>
                 </div>
                 <div class="flex flex-col items-center gap-3 cursor-pointer group">
-                    <div class="w-14 h-14 rounded-full border border-white/10 flex items-center justify-center group-hover:border-gold group-hover:bg-gold/10 transition-all">
-                        <span class="text-xl">♍</span>
-                    </div>
+                    <div class="w-14 h-14 rounded-full border border-white/10 flex items-center justify-center group-hover:border-gold group-hover:bg-gold/10 transition-all text-xl">♍</div>
                     <span class="text-[10px] tracking-widest text-white/50 group-hover:text-white uppercase">Virgo</span>
+                </div>
+                <div class="flex flex-col items-center gap-3 cursor-pointer group">
+                    <div class="w-14 h-14 rounded-full border border-white/10 flex items-center justify-center group-hover:border-gold group-hover:bg-gold/10 transition-all text-xl">♎</div>
+                    <span class="text-[10px] tracking-widest text-white/50 group-hover:text-white uppercase">Libra</span>
+                </div>
+                <div class="flex flex-col items-center gap-3 cursor-pointer group">
+                    <div class="w-14 h-14 rounded-full border border-white/10 flex items-center justify-center group-hover:border-gold group-hover:bg-gold/10 transition-all text-xl">♏</div>
+                    <span class="text-[10px] tracking-widest text-white/50 group-hover:text-white uppercase">Scorpio</span>
+                </div>
+                <div class="flex flex-col items-center gap-3 cursor-pointer group">
+                    <div class="w-14 h-14 rounded-full border border-white/10 flex items-center justify-center group-hover:border-gold group-hover:bg-gold/10 transition-all text-xl">♐</div>
+                    <span class="text-[10px] tracking-widest text-white/50 group-hover:text-white uppercase">Sagittarius</span>
+                </div>
+                <div class="flex flex-col items-center gap-3 cursor-pointer group">
+                    <div class="w-14 h-14 rounded-full border border-white/10 flex items-center justify-center group-hover:border-gold group-hover:bg-gold/10 transition-all text-xl">♑</div>
+                    <span class="text-[10px] tracking-widest text-white/50 group-hover:text-white uppercase">Capricorn</span>
+                </div>
+                <div class="flex flex-col items-center gap-3 cursor-pointer group">
+                    <div class="w-14 h-14 rounded-full border border-white/10 flex items-center justify-center group-hover:border-gold group-hover:bg-gold/10 transition-all text-xl">♒</div>
+                    <span class="text-[10px] tracking-widest text-white/50 group-hover:text-white uppercase">Aquarius</span>
+                </div>
+                <div class="flex flex-col items-center gap-3 cursor-pointer group">
+                    <div class="w-14 h-14 rounded-full border border-white/10 flex items-center justify-center group-hover:border-gold group-hover:bg-gold/10 transition-all text-xl">♓</div>
+                    <span class="text-[10px] tracking-widest text-white/50 group-hover:text-white uppercase">Pisces</span>
                 </div>
             </div>
             <div class="mt-16 text-center">
-                <p class="text-white/30 text-xs tracking-widest font-light">點擊星座圖示查看本月深度運勢解析</p>
+                <p class="text-white/30 text-xs tracking-widest font-light italic">Click on a zodiac sign for in-depth lunar and solar guidance.</p>
             </div>
+        </div>
+    </section>
+
+    <!-- Community Section -->
+    <section id="community" class="py-40 bg-black text-center relative overflow-hidden">
+        <div class="container mx-auto px-6 max-w-2xl relative z-10">
+            <h2 class="text-4xl font-cinzel text-white mb-8 tracking-widest">JOIN THE INNER CIRCLE</h2>
+            <p class="text-white/60 font-light mb-12 text-lg">Connect with cosmic wisdom and stay ahead of celestial shifts.</p>
+            <button class="bg-gradient-to-r from-purple-900 to-indigo-900 px-16 py-6 rounded-full font-bold tracking-[0.3em] uppercase text-sm hover:shadow-[0_0_30px_rgba(138,43,226,0.5)] transition-all">
+                Join Now
+            </button>
         </div>
     </section>
 
@@ -324,7 +335,7 @@
     <script>
         lucide.createIcons();
 
-        // 星空背景
+        // Starfield Canvas
         const canvas = document.getElementById('star-canvas');
         const ctx = canvas.getContext('2d');
         let width, height, stars = [];
@@ -332,7 +343,7 @@
         function init() {
             width = canvas.width = window.innerWidth;
             height = canvas.height = window.innerHeight;
-            stars = Array.from({length: 200}, () => ({
+            stars = Array.from({length: 250}, () => ({
                 x: Math.random() * width,
                 y: Math.random() * height,
                 size: Math.random() * 1.5,
